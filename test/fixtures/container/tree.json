@@ -324,162 +324,196 @@
               "type": "containerDirective",
               "name": "c",
               "attributes": {},
-              "children": [],
-              "position": {
-                "start": {
-                  "line": 21,
-                  "column": 1,
-                  "offset": 141
-                },
-                "end": {
-                  "line": 22,
-                  "column": 1,
-                  "offset": 146
-                }
-              }
-            }
-          ],
-          "position": {
-            "start": {
-              "line": 20,
-              "column": 1,
-              "offset": 135
-            },
-            "end": {
-              "line": 22,
-              "column": 1,
-              "offset": 146
-            }
-          }
-        }
-      ],
-      "position": {
-        "start": {
-          "line": 19,
-          "column": 1,
-          "offset": 128
-        },
-        "end": {
-          "line": 22,
-          "column": 6,
-          "offset": 151
-        }
-      }
-    },
-    {
-      "type": "containerDirective",
-      "name": "a",
-      "attributes": {},
-      "children": [
-        {
-          "type": "paragraph",
-          "children": [
-            {
-              "type": "text",
-              "value": "b",
-              "position": {
-                "start": {
-                  "line": 25,
-                  "column": 1,
-                  "offset": 160
-                },
-                "end": {
-                  "line": 25,
-                  "column": 2,
-                  "offset": 161
-                }
-              }
-            }
-          ],
-          "position": {
-            "start": {
-              "line": 25,
-              "column": 1,
-              "offset": 160
-            },
-            "end": {
-              "line": 25,
-              "column": 2,
-              "offset": 161
-            }
-          }
-        },
-        {
-          "type": "containerDirective",
-          "name": "c",
-          "attributes": {},
-          "children": [
-            {
-              "type": "paragraph",
               "children": [
                 {
-                  "type": "text",
-                  "value": "d",
-                  "position": {
-                    "start": {
-                      "line": 27,
-                      "column": 1,
-                      "offset": 168
-                    },
-                    "end": {
-                      "line": 27,
-                      "column": 2,
-                      "offset": 169
-                    }
-                  }
-                }
-              ],
-              "position": {
-                "start": {
-                  "line": 27,
-                  "column": 1,
-                  "offset": 168
-                },
-                "end": {
-                  "line": 27,
-                  "column": 2,
-                  "offset": 169
-                }
-              }
-            },
-            {
-              "type": "containerDirective",
-              "name": "e",
-              "attributes": {},
-              "children": [
-                {
-                  "type": "list",
-                  "ordered": false,
-                  "start": null,
-                  "spread": false,
+                  "type": "paragraph",
                   "children": [
                     {
-                      "type": "listItem",
-                      "spread": false,
-                      "checked": null,
+                      "type": "text",
+                      "value": ":::::",
+                      "position": {
+                        "start": {
+                          "line": 22,
+                          "column": 1,
+                          "offset": 146
+                        },
+                        "end": {
+                          "line": 22,
+                          "column": 6,
+                          "offset": 151
+                        }
+                      }
+                    }
+                  ],
+                  "position": {
+                    "start": {
+                      "line": 22,
+                      "column": 1,
+                      "offset": 146
+                    },
+                    "end": {
+                      "line": 22,
+                      "column": 6,
+                      "offset": 151
+                    }
+                  }
+                },
+                {
+                  "type": "containerDirective",
+                  "name": "a",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "type": "paragraph",
                       "children": [
                         {
-                          "type": "list",
-                          "ordered": false,
-                          "start": null,
-                          "spread": false,
+                          "type": "text",
+                          "value": "b",
+                          "position": {
+                            "start": {
+                              "line": 25,
+                              "column": 1,
+                              "offset": 160
+                            },
+                            "end": {
+                              "line": 25,
+                              "column": 2,
+                              "offset": 161
+                            }
+                          }
+                        }
+                      ],
+                      "position": {
+                        "start": {
+                          "line": 25,
+                          "column": 1,
+                          "offset": 160
+                        },
+                        "end": {
+                          "line": 25,
+                          "column": 2,
+                          "offset": 161
+                        }
+                      }
+                    },
+                    {
+                      "type": "containerDirective",
+                      "name": "c",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "type": "paragraph",
                           "children": [
                             {
-                              "type": "listItem",
+                              "type": "text",
+                              "value": "d",
+                              "position": {
+                                "start": {
+                                  "line": 27,
+                                  "column": 1,
+                                  "offset": 168
+                                },
+                                "end": {
+                                  "line": 27,
+                                  "column": 2,
+                                  "offset": 169
+                                }
+                              }
+                            }
+                          ],
+                          "position": {
+                            "start": {
+                              "line": 27,
+                              "column": 1,
+                              "offset": 168
+                            },
+                            "end": {
+                              "line": 27,
+                              "column": 2,
+                              "offset": 169
+                            }
+                          }
+                        },
+                        {
+                          "type": "containerDirective",
+                          "name": "e",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "type": "list",
+                              "ordered": false,
+                              "start": null,
                               "spread": false,
-                              "checked": null,
                               "children": [
                                 {
-                                  "type": "paragraph",
+                                  "type": "listItem",
+                                  "spread": false,
+                                  "checked": null,
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "value": "f",
+                                      "type": "list",
+                                      "ordered": false,
+                                      "start": null,
+                                      "spread": false,
+                                      "children": [
+                                        {
+                                          "type": "listItem",
+                                          "spread": false,
+                                          "checked": null,
+                                          "children": [
+                                            {
+                                              "type": "paragraph",
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "value": "f",
+                                                  "position": {
+                                                    "start": {
+                                                      "line": 29,
+                                                      "column": 5,
+                                                      "offset": 179
+                                                    },
+                                                    "end": {
+                                                      "line": 29,
+                                                      "column": 6,
+                                                      "offset": 180
+                                                    }
+                                                  }
+                                                }
+                                              ],
+                                              "position": {
+                                                "start": {
+                                                  "line": 29,
+                                                  "column": 5,
+                                                  "offset": 179
+                                                },
+                                                "end": {
+                                                  "line": 29,
+                                                  "column": 6,
+                                                  "offset": 180
+                                                }
+                                              }
+                                            }
+                                          ],
+                                          "position": {
+                                            "start": {
+                                              "line": 29,
+                                              "column": 3,
+                                              "offset": 177
+                                            },
+                                            "end": {
+                                              "line": 29,
+                                              "column": 6,
+                                              "offset": 180
+                                            }
+                                          }
+                                        }
+                                      ],
                                       "position": {
                                         "start": {
                                           "line": 29,
-                                          "column": 5,
-                                          "offset": 179
+                                          "column": 3,
+                                          "offset": 177
                                         },
                                         "end": {
                                           "line": 29,
@@ -492,8 +526,8 @@
                                   "position": {
                                     "start": {
                                       "line": 29,
-                                      "column": 5,
-                                      "offset": 179
+                                      "column": 1,
+                                      "offset": 175
                                     },
                                     "end": {
                                       "line": 29,
@@ -506,8 +540,8 @@
                               "position": {
                                 "start": {
                                   "line": 29,
-                                  "column": 3,
-                                  "offset": 177
+                                  "column": 1,
+                                  "offset": 175
                                 },
                                 "end": {
                                   "line": 29,
@@ -519,134 +553,134 @@
                           ],
                           "position": {
                             "start": {
-                              "line": 29,
-                              "column": 3,
-                              "offset": 177
+                              "line": 28,
+                              "column": 1,
+                              "offset": 170
                             },
                             "end": {
-                              "line": 29,
+                              "line": 30,
+                              "column": 4,
+                              "offset": 184
+                            }
+                          }
+                        },
+                        {
+                          "type": "blockquote",
+                          "children": [
+                            {
+                              "type": "paragraph",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "value": "g h\n:::::",
+                                  "position": {
+                                    "start": {
+                                      "line": 31,
+                                      "column": 3,
+                                      "offset": 187
+                                    },
+                                    "end": {
+                                      "line": 32,
+                                      "column": 6,
+                                      "offset": 196
+                                    }
+                                  }
+                                }
+                              ],
+                              "position": {
+                                "start": {
+                                  "line": 31,
+                                  "column": 3,
+                                  "offset": 187
+                                },
+                                "end": {
+                                  "line": 32,
+                                  "column": 6,
+                                  "offset": 196
+                                }
+                              }
+                            }
+                          ],
+                          "position": {
+                            "start": {
+                              "line": 31,
+                              "column": 1,
+                              "offset": 185
+                            },
+                            "end": {
+                              "line": 32,
                               "column": 6,
-                              "offset": 180
+                              "offset": 196
                             }
                           }
                         }
                       ],
                       "position": {
                         "start": {
-                          "line": 29,
+                          "line": 26,
                           "column": 1,
-                          "offset": 175
+                          "offset": 162
                         },
                         "end": {
-                          "line": 29,
-                          "column": 6,
-                          "offset": 180
+                          "line": 33,
+                          "column": 1,
+                          "offset": 197
                         }
                       }
                     }
                   ],
                   "position": {
                     "start": {
-                      "line": 29,
+                      "line": 24,
                       "column": 1,
-                      "offset": 175
+                      "offset": 153
                     },
                     "end": {
-                      "line": 29,
-                      "column": 6,
-                      "offset": 180
+                      "line": 33,
+                      "column": 1,
+                      "offset": 197
                     }
                   }
                 }
               ],
               "position": {
                 "start": {
-                  "line": 28,
+                  "line": 21,
                   "column": 1,
-                  "offset": 170
+                  "offset": 141
                 },
                 "end": {
-                  "line": 30,
-                  "column": 4,
-                  "offset": 184
-                }
-              }
-            },
-            {
-              "type": "blockquote",
-              "children": [
-                {
-                  "type": "paragraph",
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "g h",
-                      "position": {
-                        "start": {
-                          "line": 31,
-                          "column": 3,
-                          "offset": 187
-                        },
-                        "end": {
-                          "line": 31,
-                          "column": 6,
-                          "offset": 190
-                        }
-                      }
-                    }
-                  ],
-                  "position": {
-                    "start": {
-                      "line": 31,
-                      "column": 3,
-                      "offset": 187
-                    },
-                    "end": {
-                      "line": 31,
-                      "column": 6,
-                      "offset": 190
-                    }
-                  }
-                }
-              ],
-              "position": {
-                "start": {
-                  "line": 31,
+                  "line": 33,
                   "column": 1,
-                  "offset": 185
-                },
-                "end": {
-                  "line": 31,
-                  "column": 6,
-                  "offset": 190
+                  "offset": 197
                 }
               }
             }
           ],
           "position": {
             "start": {
-              "line": 26,
+              "line": 20,
               "column": 1,
-              "offset": 162
+              "offset": 135
             },
             "end": {
-              "line": 32,
+              "line": 33,
               "column": 1,
-              "offset": 191
+              "offset": 197
             }
           }
         }
       ],
       "position": {
         "start": {
-          "line": 24,
+          "line": 19,
           "column": 1,
-          "offset": 153
+          "offset": 128
         },
         "end": {
-          "line": 32,
-          "column": 6,
-          "offset": 196
+          "line": 33,
+          "column": 1,
+          "offset": 197
         }
       }
     }

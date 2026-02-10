@@ -10,7 +10,8 @@
 
 **[remark][]** plugin to support the [generic directives
 proposal][commonmark-prop] (`:cite[smith04]`,
-`::youtube[Video of a cat in a box]{v=01ab2cd3efg}`, and such).
+`::youtube[Video of a cat in a box]{v=01ab2cd3efg}`, `[text]{.class}`,
+`::: {.note}`, and such).
 
 ## Contents
 
@@ -23,6 +24,7 @@ proposal][commonmark-prop] (`:cite[smith04]`,
 *   [Examples](#examples)
     *   [Example: YouTube](#example-youtube)
     *   [Example: Styled blocks](#example-styled-blocks)
+    *   [Example: Pandoc fenced divs and bracketed spans](#example-pandoc-fenced-divs-and-bracketed-spans)
 *   [Authoring](#authoring)
 *   [HTML](#html)
 *   [CSS](#css)
@@ -39,6 +41,8 @@ proposal][commonmark-prop] (`:cite[smith04]`,
 
 This package is a [unified][] ([remark][]) plugin to add support for directives:
 one syntax for arbitrary extensions in markdown.
+It also supports Pandoc-compatible fenced divs (`::: {.class}`) and
+bracketed spans (`[text]{.class}`).
 
 ## When should I use this?
 
@@ -338,9 +342,53 @@ if you chose xxx, you should also use yyy somewhere…
 </div>
 ```
 
+### Example: Pandoc fenced divs and bracketed spans
+
+This plugin supports Pandoc-compatible extensions.
+Container directives can omit the name when they include attributes (fenced
+divs), and bracketed spans let you apply attributes to inline content
+without a colon prefix:
+
+```markdown
+::: {.note}
+This is a note.
+:::
+
+This has [important]{.highlight} text.
+```
+
+When processing these with a plugin similar to the styled blocks example above,
+nameless directives have an empty `name` property (`''`).
+You can check for this and assign a default tag name:
+
+```js
+visit(tree, (node) => {
+  if (
+    node.type === 'containerDirective' ||
+    node.type === 'leafDirective' ||
+    node.type === 'textDirective'
+  ) {
+    const data = node.data || (node.data = {})
+    // Use 'div' for nameless containers, 'span' for nameless text/spans
+    const tagName = node.name || (node.type === 'containerDirective' ? 'div' : 'span')
+    data.hName = tagName
+    data.hProperties = h(tagName, node.attributes || {}).properties
+  }
+})
+```
+
+This would yield:
+
+```html
+<div class="note">
+  <p>This is a note.</p>
+</div>
+<p>This has <span class="highlight">important</span> text.</p>
+```
+
 ## Authoring
 
-When authoring markdown with directives, keep in mind that they don’t work in
+When authoring markdown with directives, keep in mind that they don't work in
 most places.
 On your own site it can be great!
 
